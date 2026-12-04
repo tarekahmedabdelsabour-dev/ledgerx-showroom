@@ -31,6 +31,9 @@ class CarBooking(Document):
 	def cancel_booking(self, refund=0):
 		"""Free the car. The deposit is paid back, or stays with the customer as an advance (to be kept by the showroom by hand)."""
 		self.check_permission("write")
+		_row = frappe.db.get_value(self.doctype, self.name, ['status'], as_dict=True, for_update=True)  # row lock: a double click waits, then sees the result
+		for _k, _v in (_row or {}).items():
+			self.set(_k, _v)
 		if self.status != "Active":
 			frappe.throw(_("The booking is {0}").format(_(self.status)))
 		if int(refund) and flt(self.deposit):
