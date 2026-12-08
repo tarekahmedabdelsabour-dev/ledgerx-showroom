@@ -305,3 +305,8 @@ Reversal of the cost of sale {0},عكس تكلفة البيع {0}
 Issue Credit Note,إصدار إشعار دائن
 Credit Note,إشعار دائن
 Cost of Sale Reversal Entry,قيد عكس تكلفة البيع
+Additional Salary,راتب إضافي
+Employee,الموظف
+Payment Entry,قيد دفع
+Reason,السبب
+"Set this account as the Disbursement Account of the loan product, so a loan paid out to settle a car invoice nets to zero.",اجعل هذا الحساب حساب الصرف لمنتج القرض، فيصبح القرض المصروف لتسوية فاتورة سيارة صفراً.
